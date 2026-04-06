@@ -1,0 +1,143 @@
+* {
+    margin: 1;
+    padding: 1;
+}
+
+main {
+    padding: 23px;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.list-header h2 {
+    font-size: 24px;
+}
+
+.create-list {
+    background-color: #2E2A88;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+    transition:all .3s ease-in-out;
+}
+
+.create-list:hover {
+    background-color: #463fc7;
+    transform: scale(0.9);
+    transition-delay: .2s;
+
+}
+
+.lists-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.list-itemfavorites {
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    background-color: #8015CE;
+    font-size: 20px;
+    color: #EBD1FF;
+    font-weight: 600;
+    font-family: Arial;
+    transition:all .2s ease-in-out;
+}
+
+.list-itemfavorites:hover {
+    background-color: #c77dff;
+    color: #EBD1FF;
+    transform: scale(1.1);
+    transition-delay: .1s;
+}
+
+.list-itemsaved {
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    background-color: #A83FF4;
+    font-size: 20px;
+    color: #EBD1FF;
+    font-weight: 600;
+    font-family: Arial;
+    transition:all .2s ease-in-out;
+}
+
+.list-itemsaved:hover {
+    background-color: #A83FF4;
+    color: #EBD1FF;
+    transform: scale(1.1);
+    transition-delay: .1s;
+}
+
+.list-itemmylast-watch {
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    background-color: #c77dff;
+    font-size: 20px;
+    color: #EBD1FF;
+    font-weight: 600;
+    font-family: Arial;
+    transition:all .2s ease-in-out;
+}
+
+.list-itemmylast-watch:hover {
+    background-color: #8015CE;
+    color: #EBD1FF;
+    transform: scale(1.1);
+    transition-delay: .1s;
+}
+
+.list-item .list-header {
+    margin-bottom: 10px;
+}
+
+.last-watch {
+    margin-bottom: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.last-watch h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.movie-list {
+    display: flex;
+    gap: 15px;
+}
+
+.movie-item img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    transition: .2s ease-in-out;
+}
+
+.movie-item p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.movie-item:hover img {
+    transform: translateY(-10px);
+    transition: 0.2s all linear;
+    transition-delay: .1s;
+}

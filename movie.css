@@ -1,0 +1,44 @@
+* {
+    margin: 2;
+    padding: 2;
+}
+
+.last-watch {
+    margin-bottom: 40px;
+}
+
+.last-watch h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.movie-list {
+    display: flex;
+    gap: 15px;
+}
+
+.movie-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: .2s ease-in-out;
+}
+
+.movie-item p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.movie-item:hover img {
+    transform: translateY(-10px);
+    transition: 0.2s all linear;
+    transition-delay: .1s;
+}
+
+.terms-link {
+    color: red;
+}                                                                                                                                                                                    

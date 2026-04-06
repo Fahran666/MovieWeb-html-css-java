@@ -1,0 +1,144 @@
+* {
+    margin: 2;
+    padding: 2;
+}
+
+body h2 {
+    color: #fff;
+    font-family: 'Rockwell';
+}
+
+.main {
+    display: flex;
+    justify-content: left ;
+    align-items: left;
+    height: 430px;
+}
+
+.movie-display {
+    display: flex;
+    gap: 20px;
+}
+
+.movie-image {
+    margin: 8px;
+    transition: .2s ease-in-out;
+}
+
+.movie {
+    height: 390px;
+    width: 290px;
+    transition: .2s ease-in-out;
+    background-color: black;
+}
+
+.movie-image:hover .movie {
+    transform: translateY(-10px);
+    transition: 0.2s all linear;
+}
+
+.movie-details h3 {
+    font-size: 28px;
+    color: #fff;
+    font-family: 'Rockwell';
+}
+
+.rating {
+    font-size: 24px;
+    margin: 8px 0;
+    color: gold;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: #D59DFF;
+    border: none;
+    color: #271932;
+    font-family: 'Georgia';
+    cursor: pointer;
+    font-weight: 800;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: .3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #8015CE;
+    transition-delay: .2s;
+    color: #EBD1FF;
+}
+
+.last-watch, .choices {
+    margin-bottom: 60px;
+}
+
+.last-watch h2, .choices h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.movie-list {
+    display: flex;
+    gap: 18px;
+}
+
+.movie-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: black;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+}
+
+.movie-item img:hover  {
+    transform: translateY(-10px);
+    transition: 0.2s all linear;
+    transition-delay: .1s;
+}
+
+.movie-item p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Georgia';
+}
+
+.movie-grid {
+    display: flex;
+    gap: 10px;
+}
+
+.movie-grid .movie-item {
+    width: 130px;
+    height: 230px;
+}
+
+.bx {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+    position: relative;
+    top: 67px;
+    margin: 10px;
+    padding: 5px;
+    background-color: #8015CE;
+    border-radius: 10px;
+    transition: .3s ease-in-out;
+}
+
+.bx:hover {
+    background-color: #4B0082;
+    transition-delay: .2s;
+    transform: scale(1.1);
+}

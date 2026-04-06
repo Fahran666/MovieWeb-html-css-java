@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url(downloaded_image1.png);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.5s ease;
+}
+
+.form-container {
+  backdrop-filter: blur(10px);
+  background: transparent;
+  color: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+ 
+}
+
+h2 {
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+p {
+  text-align: left;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 14px;
+}
+
+input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+.payment-methods label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #007bff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form-group label {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.form-group a {
+  color: #007bff;
+  text-decoration: none;
+}
+.form-group a:hover {
+  text-decoration: underline;
+}
+
+button:hover {
+  background: linear-gradient(#007bff,#6114bf);
+}
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 5px; 
+}
+
+.terms input[type="checkbox"] {
+  margin: 0;
+  width: 16px; 
+  height: 16px;
+}
+
+.terms label {
+  font-size: 14px;
+  color: #f8f5f5; 
+}
+
+.terms-link:hover {
+  text-decoration: underline; 
+}

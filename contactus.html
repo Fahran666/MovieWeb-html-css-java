@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MovieVerse</title>
+    <link rel="stylesheet" href="contactus.css">
+    <style>
+        body {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            background-color: #151515;
+            color: rgb(255, 255, 255);
+            padding: 20px;
+            background: url(downloaded_image1.png) no-repeat;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="contact-us">
+        <h2 style="color: white;">Contact Us</h2>
+        <p>We've got a team ready to help with any issue you may be having</p>
+        <p>Please contact us with the contact listed</p>
+
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:movieverse98@gmail.com">movieverse98@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+6282298916075">82298916075</a></p>
+            <p><strong>Hours:</strong> Mon - Sat, 10:00 AM - 10:00 PM</p>
+            <p><strong></strong> Sunday, 12:00 AM - 8:00 PM</p>
+        </div>
+
+        <div class="contact-options">
+            <div class="contact-card help-support">
+                <h3>Help & Support</h3>
+                <p>Our support team is soread across the globe to give you answer fast.</p>
+                <br>
+                <a href="gethelp.html"><button class="button">Get Help</button></a>
+                <script>
+                    $(function() {
+                       $("a").click(function (event) {
+                           alert("Get help");
+                       });
+                   });
+                </script>
+            </div>
+
+            <div class="contact-card feedback">
+                <h3>Feedback</h3>
+                <p>We value your feedback to improve our services. Let us know your thoughts!</p>
+                <a href="feedback.html"><button class="button1">Submit Feedback</button></a>                
+                <script>
+                   $(function() {
+                       $("a").click(function (event) {
+                           alert("Feedback");
+                       });
+                   });
+                </script>
+                
+            </div>
+
+            <div class="contact-card our">
+                <h3>Our main office</h3>
+                <p>Jababeka Education Park, Jl. Kampus Hijau, Kec. Cikarang Utara, Kab. Bekasi, Jawa Barat 17530</p>
+                <button class="button2">More Location</button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(downloaded_image1.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .reset-password-container {
+    background-color: #6a0dad; 
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: white;
+    width: 300px;
+  }
+  
+  .reset-password-container h2 {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .reset-password-container form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .reset-password-container label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .reset-password-container input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .reset-password-container button {
+    background-color: #d1a5f0;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .reset-password-container button:hover {
+    background-color: #9c4dcc;
+  }
+  
+  .sign-in {
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .sign-in a {
+    color: #fceaff;
+    text-decoration: none;
+  }
+  
+  .sign-in a:hover {
+    text-decoration: underline;
+  }

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: url(background\ login.png) no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+         .error-message {
+        color: rgb(255, 255, 255);
+        margin-bottom: 10px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form Movie Verse</title>
+    <link rel="stylesheet" href="login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>    
+
+</head>
+
+<body>
+    <div class="wrapper">
+        <form action="">
+            <h1>Welcome Back</h1>
+            <div class="input-box">
+                <input type="text" placeholder="Email" 
+                required>
+                <i class='bx bxs-user-circle'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Password" 
+                required>
+                <i class='bx bxs-lock-alt' ></i>
+            </div>
+
+            <div class="remember-forget">
+                <label><input type="checkbox"> Remember me 
+                </label>
+                <a href="forgot.html" style="color: white;">Forgot Password?</a>
+            </div>
+    
+            <a href="homepage.html"><button class="btn">Log in</button></a>
+
+            <div class="register-link">
+                <p>Don't have an account? 
+                    <a href="#">Register</a>
+                </p>
+            </div>
+        </form>
+    </div>
+<script>
+    $(document).ready(function() {
+        $('.input-box input').keypress(function(event) {
+            if (event.which === 13) {
+                event.preventDefault(); 
+                if (validateForm()) { 
+                    $('form').submit(); 
+                }
+            }
+        });
+    
+        
+        $('form').on('submit', function(event) {
+            if (!validateForm()) {
+                event.preventDefault(); 
+            }
+        });
+    
+    
+        function validateForm() {
+            let email = $('input[type="text"]').eq(0).val(); 
+            let password = $('input[type="password"]').val(); 
+            let isValid = true; 
+    
+            $('.error-message').remove();
+    
+            if (email === '' && password === '') {
+                isValid = false;
+                showError('Email and Password must be filled out.');
+            } else if (email === '') {
+                isValid = false;
+                showError('Email must be filled out.');
+            } else if (password === '') {
+                isValid = false;
+                showError('Password must be filled out.');
+            }
+    
+            if (email !== '' && !email.includes('@')) {
+                isValid = false;
+                showError('Invalid Email format. Email must contain "@"');
+            }
+    
+            return isValid; 
+        }
+    
+        function showError(message) {
+            $('<div class="error-message" style="color: white; margin-top: 10px;">' + message + '</div>').insertAfter('form');
+        }
+    });
+</script>  
+</body>
+</html>
